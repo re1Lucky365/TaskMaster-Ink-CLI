@@ -1,3 +1,6 @@
+pip install jsonschema pyyaml
+python3 validate_security_policy.py policy.yaml --schema security-policy.schema.json
+
 #!/usr/bin/env python3
 """Validate security policy / guardrail configs (JSON or YAML) against schema and invariants."""
 
